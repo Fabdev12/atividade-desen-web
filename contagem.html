@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Contagem Regressiva</title>
+</head>
+<body>
+  <h2>Contagem Regressiva</h2>
+  <div id="resultado"></div>
+
+  <script>
+    let inicio = parseInt(prompt("Digite um número para a contagem regressiva:"));
+    let divResultado = document.getElementById("resultado");
+
+    for (let i = inicio; i >= 0; i--) {
+      divResultado.innerHTML += i + "<br>";
+    }
+  </script>
+</body>
+</html>
